@@ -17,10 +17,17 @@
 
 ## 🚀 About Me
 
-* 🔭 Currently building **[Medha AI](https://github.com/the-coder-aadi/GenAi-Project)**
-* 🌱 Currently learning **AI Agents, Advanced Generative AI & Scalable Full-Stack Development**
-* 👯 Looking to collaborate on **innovative Web & GenAI projects**
-* 💬 Ask me about **Web Development & Generative AI**
+🔭 Currently Working: Full Stack Developer Intern at Global Impact Welfare (6-Month Internship)
+
+🚀 Built: Medha AI – An AI-powered project focused on exploring the potential of Generative AI.
+
+🌱 Currently Learning: AI Agents, Advanced Generative AI, System Design & Scalable Full-Stack Development.
+
+💻 Tech Interests: Full Stack Development, Generative AI, AI Agents & Building Real-World Applications.
+
+👯 Looking to Collaborate On: Innovative Web Development & GenAI Projects.
+
+💬 Ask Me About: Web Development, Full Stack Development & Generative AI.
 * 📫 Reach me at **[meghakourav7@gmail.com](mailto:meghakourav7@gmail.com)**
 * ⚡ Fun fact: **I learn by building and build what I imagine. 🚀**
 
