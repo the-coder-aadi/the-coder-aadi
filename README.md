@@ -74,7 +74,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original-wordmark.svg" width="45" height="45" alt="Firebase"/>
 
   <!-- AI & GenAI -->
-  <img src="https://cdn.simpleicons.org/openai/412991" width="45" height="45" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="35" alt="OpenAI"/>
   <img src="https://cdn.simpleicons.org/langchain" width="45" height="45" alt="LangChain"/>
 
   <!-- Tools -->
