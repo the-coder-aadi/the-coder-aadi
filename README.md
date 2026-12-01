@@ -74,17 +74,16 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original-wordmark.svg" width="45" height="45" alt="Firebase"/>
 
   <!-- AI & GenAI -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://cdn.simpleicons.org/openai" width="45" height="45" alt="OpenAI"/>
+  <img src="https://cdn.simpleicons.org/openai/412991" width="45" height="45" alt="OpenAI"/>
   <img src="https://cdn.simpleicons.org/langchain" width="45" height="45" alt="LangChain"/>
 
   <!-- Tools -->
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" height="45" alt="Git"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
-  <img src="https://www.vectorlogo.zone/logos/postman/postman-icon.svg" width="45" height="45" alt="Postman"/>
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="45" height="45" alt="Postman"/>
   <img src="https://cdn.worldvectorlogo.com/logos/jira-1.svg" width="45" height="45" alt="Jira"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudinary/cloudinary-original.svg" width="45" height="45" alt="Cloudinary"/>
+  <img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="45" height="45" alt="Cloudinary"/>
 
   <!-- Deployment -->
   <img src="https://cdn.simpleicons.org/render" width="45" height="45" alt="Render"/>
