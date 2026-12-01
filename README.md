@@ -19,7 +19,7 @@
 
 🔭 Currently Working: Full Stack Developer Intern at Global Impact Welfare (6-Month Internship)
 
-🚀 Built: Medha AI – An AI-powered project focused on exploring the potential of Generative AI.
+🚀 Built: Medha AI – An AI-powered platform designed to make AI-driven interactions smarter and more accessible through Generative AI.
 
 🌱 Currently Learning: AI Agents, Advanced Generative AI, System Design & Scalable Full-Stack Development.
 
