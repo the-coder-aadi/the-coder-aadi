@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Megha Kourav</h1>
 
 <h3 align="center">
-  Full-Stack Developer building modern web experiences with AI. 🚀
+  Full-Stack Developer building modern web experiences with Gen AI. 🚀
 </h3>
 
 <p align="center">
